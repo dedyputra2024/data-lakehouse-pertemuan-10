@@ -1,0 +1,20 @@
+﻿$ python write.py
+Argument - Apache Parquet file name needed
+$ python write.py data-01.parquet
+$ python write.py data-01.parquet
+The file 'data-01.parquet' exists. Exit
+$ python write.py data-02.parquet
+$ python read.py
+Argument - Apache Parquet file name needed
+$ python read.py data-01.parquet
+   col1 col2
+0     1    A
+1     2    B
+2     3    C
+$ python read.py data-03.parquet
+File data-03.parquet does not exist. Exit
+$ python read.py data-02.parquet
+   col1 col2
+0     1    A
+1     2    B
+2     3    C

@@ -1,0 +1,16 @@
+# Python virtual environments & cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# SeaweedFS runtime data, DuckLake local DB, logs & binaries
+*.exe
+*.zip
+*.tar.gz
+*.log
+01-ducklake/my_ducklake.ducklake*
+03-seaweedfs-s3/data/
+
+# OS files
+.DS_Store
+Thumbs.db

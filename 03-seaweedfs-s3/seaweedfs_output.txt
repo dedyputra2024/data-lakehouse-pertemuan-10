@@ -1,0 +1,13 @@
+﻿upload ok: employees.json
+upload ok: nl_stations.csv
+upload ok: people.json
+upload ok: users.orc
+upload ok: users.parquet
+
+=== list-in-bucket.py ===
+Bucket Name: my-bucket
+employees.json
+nl_stations.csv
+people.json
+users.orc
+users.parquet
